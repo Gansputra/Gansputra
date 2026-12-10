@@ -44,7 +44,7 @@ Software Engineer focusing on **AI Engineering**, **Computer Vision**, and **Ful
         <img src="https://img.shields.io/badge/VISIT_SITE_%E2%86%97-FFFFFF?style=for-the-badge" alt="Visit Site" />
       </a>
       &nbsp;
-      <a href="https://github.com/Gansputra">
+      <a href="https://github.com/Gansputra/gansputra.vercel.app">
         <img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" />
       </a>
     </td>
